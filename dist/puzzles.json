@@ -1,33 +1,38 @@
 {
-  "launch_date": "2026-11-28",
+  "launch_date": "2026-11-29",
   "time_zone": "UTC",
-  "daily_date": "2026-11-28",
-  "puzzle_number": 13,
+  "daily_date": "2026-11-29",
+  "puzzle_number": 14,
   "puzzles": [
     {
-      "id": "guardians-of-the-galaxy-film-2014",
-      "title": "Guardians of the Galaxy",
-      "year": 2014,
-      "genre": "science fiction film, superhero film, comedy film, crime film",
+      "id": "a-minecraft-movie-2025",
+      "title": "A Minecraft Movie",
+      "year": 2025,
+      "genre": "adventure film, family film, comedy film, action film, fantasy film",
       "choices": [
         {
-          "title": "Forrest Gump"
+          "title": "Oppenheimer",
+          "year": 2023
         },
         {
-          "title": "Guardians of the Galaxy",
-          "year": 2014
+          "title": "Dune: Part Two",
+          "year": 2024
         },
         {
-          "title": "Suicide Squad"
+          "title": "Barbie",
+          "year": 2023
         },
         {
-          "title": "The Martian"
+          "title": "A Minecraft Movie",
+          "year": 2025
         }
       ],
-      "answer": 1,
+      "answer": 3,
       "selected_variant": "perceptual",
       "directors": [
-        "James Gunn"
+        "Peter Sollett",
+        "Jared Hess",
+        "Shawn Levy"
       ]
     }
   ],
