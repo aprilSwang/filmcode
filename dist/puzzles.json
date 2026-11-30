@@ -1,38 +1,36 @@
 {
-  "launch_date": "2026-11-29",
+  "launch_date": "2026-11-30",
   "time_zone": "UTC",
-  "daily_date": "2026-11-29",
-  "puzzle_number": 14,
+  "daily_date": "2026-11-30",
+  "puzzle_number": 15,
   "puzzles": [
     {
-      "id": "a-minecraft-movie-2025",
-      "title": "A Minecraft Movie",
-      "year": 2025,
-      "genre": "adventure film, family film, comedy film, action film, fantasy film",
+      "id": "the-matrix",
+      "title": "The Matrix",
+      "year": 1999,
+      "genre": "thriller film, dystopian film, cyberpunk, action thriller, post-apocalyptic film, science fiction film, action film, film noir",
       "choices": [
         {
-          "title": "Oppenheimer",
-          "year": 2023
+          "title": "Crouching Tiger, Hidden Dragon",
+          "year": 2000
         },
         {
-          "title": "Dune: Part Two",
-          "year": 2024
+          "title": "The Grinch"
         },
         {
-          "title": "Barbie",
-          "year": 2023
+          "title": "The Matrix",
+          "year": 1999
         },
         {
-          "title": "A Minecraft Movie",
-          "year": 2025
+          "title": "Harry Potter and the Sorcerer's Stone",
+          "year": 2001
         }
       ],
-      "answer": 3,
-      "selected_variant": "perceptual",
+      "answer": 2,
+      "selected_variant": "original",
       "directors": [
-        "Peter Sollett",
-        "Jared Hess",
-        "Shawn Levy"
+        "Lana Wachowski",
+        "Lilly Wachowski"
       ]
     }
   ],
