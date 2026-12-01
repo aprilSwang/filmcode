@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-11-30",
+  "launch_date": "2026-12-01",
   "time_zone": "UTC",
-  "daily_date": "2026-11-30",
-  "puzzle_number": 15,
+  "daily_date": "2026-12-01",
+  "puzzle_number": 16,
   "puzzles": [
     {
-      "id": "the-matrix",
-      "title": "The Matrix",
-      "year": 1999,
-      "genre": "thriller film, dystopian film, cyberpunk, action thriller, post-apocalyptic film, science fiction film, action film, film noir",
+      "id": "avengers-age-of-ultron-2015",
+      "title": "Avengers: Age of Ultron",
+      "year": 2015,
+      "genre": "science fiction film, superhero film",
       "choices": [
         {
-          "title": "Crouching Tiger, Hidden Dragon",
-          "year": 2000
+          "title": "Inside Out",
+          "year": 2015
         },
         {
-          "title": "The Grinch"
+          "title": "Mad Max: Fury Road",
+          "year": 2015
         },
         {
-          "title": "The Matrix",
-          "year": 1999
+          "title": "Avengers: Age of Ultron",
+          "year": 2015
         },
         {
-          "title": "Harry Potter and the Sorcerer's Stone",
-          "year": 2001
+          "title": "The Revenant",
+          "year": 2015
         }
       ],
       "answer": 2,
       "selected_variant": "original",
       "directors": [
-        "Lana Wachowski",
-        "Lilly Wachowski"
+        "Joss Whedon"
       ]
     }
   ],
