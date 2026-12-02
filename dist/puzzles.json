@@ -1,36 +1,35 @@
 {
-  "launch_date": "2026-12-01",
+  "launch_date": "2026-12-02",
   "time_zone": "UTC",
-  "daily_date": "2026-12-01",
-  "puzzle_number": 16,
+  "daily_date": "2026-12-02",
+  "puzzle_number": 17,
   "puzzles": [
     {
-      "id": "avengers-age-of-ultron-2015",
-      "title": "Avengers: Age of Ultron",
-      "year": 2015,
-      "genre": "science fiction film, superhero film",
+      "id": "dune-part-two-2023",
+      "title": "Dune: Part Two",
+      "year": 2023,
+      "genre": "science fiction film, action film, adventure film, speculative fiction film, epic film",
       "choices": [
         {
-          "title": "Inside Out",
-          "year": 2015
+          "title": "Poor Things",
+          "year": 2023
         },
         {
-          "title": "Mad Max: Fury Road",
-          "year": 2015
+          "title": "Furiosa: A Mad Max Saga"
         },
         {
-          "title": "Avengers: Age of Ultron",
-          "year": 2015
+          "title": "Oppenheimer",
+          "year": 2023
         },
         {
-          "title": "The Revenant",
-          "year": 2015
+          "title": "Dune: Part Two",
+          "year": 2023
         }
       ],
-      "answer": 2,
-      "selected_variant": "original",
+      "answer": 3,
+      "selected_variant": "perceptual",
       "directors": [
-        "Joss Whedon"
+        "Denis Villeneuve"
       ]
     }
   ],
