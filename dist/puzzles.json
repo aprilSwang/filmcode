@@ -1,35 +1,34 @@
 {
-  "launch_date": "2026-12-02",
+  "launch_date": "2026-12-03",
   "time_zone": "UTC",
-  "daily_date": "2026-12-02",
-  "puzzle_number": 17,
+  "daily_date": "2026-12-03",
+  "puzzle_number": 18,
   "puzzles": [
     {
-      "id": "dune-part-two-2023",
-      "title": "Dune: Part Two",
-      "year": 2023,
-      "genre": "science fiction film, action film, adventure film, speculative fiction film, epic film",
+      "id": "star-trek-the-motion-picture-1979",
+      "title": "Star Trek: The Motion Picture",
+      "year": 1979,
+      "genre": "science fiction film, adventure film",
       "choices": [
         {
-          "title": "Poor Things",
-          "year": 2023
+          "title": "The Shining",
+          "year": 1980
         },
         {
-          "title": "Furiosa: A Mad Max Saga"
+          "title": "2001: A Space Odyssey"
         },
         {
-          "title": "Oppenheimer",
-          "year": 2023
+          "title": "Star Trek: The Motion Picture",
+          "year": 1979
         },
         {
-          "title": "Dune: Part Two",
-          "year": 2023
+          "title": "Star Wars: The Last Jedi"
         }
       ],
-      "answer": 3,
-      "selected_variant": "perceptual",
+      "answer": 2,
+      "selected_variant": "original",
       "directors": [
-        "Denis Villeneuve"
+        "Robert Wise"
       ]
     }
   ],
