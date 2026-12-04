@@ -1,34 +1,36 @@
 {
-  "launch_date": "2026-12-03",
+  "launch_date": "2026-12-04",
   "time_zone": "UTC",
-  "daily_date": "2026-12-03",
-  "puzzle_number": 18,
+  "daily_date": "2026-12-04",
+  "puzzle_number": 19,
   "puzzles": [
     {
-      "id": "star-trek-the-motion-picture-1979",
-      "title": "Star Trek: The Motion Picture",
-      "year": 1979,
-      "genre": "science fiction film, adventure film",
+      "id": "the-princess-bride-1987",
+      "title": "The Princess Bride",
+      "year": 1987,
+      "genre": "romantic comedy film, fantasy film, pirate film, swashbuckler film, sword and sorcery film, cinematic fairy tale",
       "choices": [
         {
-          "title": "The Shining",
-          "year": 1980
+          "title": "Akira",
+          "year": 1988
         },
         {
-          "title": "2001: A Space Odyssey"
+          "title": "The Last Emperor",
+          "year": 1987
         },
         {
-          "title": "Star Trek: The Motion Picture",
-          "year": 1979
+          "title": "The Princess Bride",
+          "year": 1987
         },
         {
-          "title": "Star Wars: The Last Jedi"
+          "title": "My Neighbor Totoro",
+          "year": 1988
         }
       ],
       "answer": 2,
       "selected_variant": "original",
       "directors": [
-        "Robert Wise"
+        "Rob Reiner"
       ]
     }
   ],
