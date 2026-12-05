@@ -1,36 +1,35 @@
 {
-  "launch_date": "2026-12-04",
+  "launch_date": "2026-12-05",
   "time_zone": "UTC",
-  "daily_date": "2026-12-04",
-  "puzzle_number": 19,
+  "daily_date": "2026-12-05",
+  "puzzle_number": 20,
   "puzzles": [
     {
-      "id": "the-princess-bride-1987",
-      "title": "The Princess Bride",
-      "year": 1987,
-      "genre": "romantic comedy film, fantasy film, pirate film, swashbuckler film, sword and sorcery film, cinematic fairy tale",
+      "id": "independence-day-1996",
+      "title": "Independence Day",
+      "year": 1996,
+      "genre": "adventure science fiction, thriller film, alien invasion, disaster film, science fiction film, adventure film, action film",
       "choices": [
         {
-          "title": "Akira",
-          "year": 1988
+          "title": "Independence Day",
+          "year": 1996
         },
         {
-          "title": "The Last Emperor",
-          "year": 1987
+          "title": "Ghost in the Shell",
+          "year": 1995
         },
         {
-          "title": "The Princess Bride",
-          "year": 1987
+          "title": "The Edge of Tomorrow"
         },
         {
-          "title": "My Neighbor Totoro",
-          "year": 1988
+          "title": "Toy Story",
+          "year": 1995
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "original",
       "directors": [
-        "Rob Reiner"
+        "Roland Emmerich"
       ]
     }
   ],
