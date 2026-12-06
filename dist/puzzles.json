@@ -1,35 +1,35 @@
 {
-  "launch_date": "2026-12-05",
+  "launch_date": "2026-12-06",
   "time_zone": "UTC",
-  "daily_date": "2026-12-05",
-  "puzzle_number": 20,
+  "daily_date": "2026-12-06",
+  "puzzle_number": 21,
   "puzzles": [
     {
-      "id": "independence-day-1996",
-      "title": "Independence Day",
-      "year": 1996,
-      "genre": "adventure science fiction, thriller film, alien invasion, disaster film, science fiction film, adventure film, action film",
+      "id": "alien-film-1979",
+      "title": "Alien",
+      "year": 1979,
+      "genre": "horror film, science fiction film, thriller film, body horror film, science fiction horror film, adventure film, fantasy film, mystery film",
       "choices": [
         {
-          "title": "Independence Day",
-          "year": 1996
+          "title": "Alien",
+          "year": 1979
         },
         {
-          "title": "Ghost in the Shell",
-          "year": 1995
+          "title": "Midnight in Paris"
         },
         {
-          "title": "The Edge of Tomorrow"
+          "title": "The Shining",
+          "year": 1980
         },
         {
-          "title": "Toy Story",
-          "year": 1995
+          "title": "Star Wars: The Empire Strikes Back",
+          "year": 1980
         }
       ],
       "answer": 0,
-      "selected_variant": "original",
+      "selected_variant": "perceptual",
       "directors": [
-        "Roland Emmerich"
+        "Ridley Scott"
       ]
     }
   ],
