@@ -1,35 +1,36 @@
 {
-  "launch_date": "2026-12-06",
+  "launch_date": "2026-12-07",
   "time_zone": "UTC",
-  "daily_date": "2026-12-06",
-  "puzzle_number": 21,
+  "daily_date": "2026-12-07",
+  "puzzle_number": 22,
   "puzzles": [
     {
-      "id": "alien-film-1979",
-      "title": "Alien",
-      "year": 1979,
-      "genre": "horror film, science fiction film, thriller film, body horror film, science fiction horror film, adventure film, fantasy film, mystery film",
+      "id": "spider-man-2-2004",
+      "title": "Spider-Man 2",
+      "year": 2004,
+      "genre": "action film, thriller film, superhero film, science fiction film, drama film",
       "choices": [
         {
-          "title": "Alien",
-          "year": 1979
+          "title": "Spider-Man 2",
+          "year": 2004
         },
         {
-          "title": "Midnight in Paris"
+          "title": "Eternal Sunshine of the Spotless Mind",
+          "year": 2004
         },
         {
-          "title": "The Shining",
-          "year": 1980
+          "title": "Howl's Moving Castle",
+          "year": 2004
         },
         {
-          "title": "Star Wars: The Empire Strikes Back",
-          "year": 1980
+          "title": "Kill Bill: Vol. 2",
+          "year": 2004
         }
       ],
       "answer": 0,
-      "selected_variant": "perceptual",
+      "selected_variant": "original",
       "directors": [
-        "Ridley Scott"
+        "Sam Raimi"
       ]
     }
   ],
