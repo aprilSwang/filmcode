@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-07",
+  "launch_date": "2026-12-08",
   "time_zone": "UTC",
-  "daily_date": "2026-12-07",
-  "puzzle_number": 22,
+  "daily_date": "2026-12-08",
+  "puzzle_number": 23,
   "puzzles": [
     {
-      "id": "spider-man-2-2004",
-      "title": "Spider-Man 2",
-      "year": 2004,
-      "genre": "action film, thriller film, superhero film, science fiction film, drama film",
+      "id": "prometheus-2012",
+      "title": "Prometheus",
+      "year": 2012,
+      "genre": "science fiction film, horror film, science fiction horror film, adventure film, action film, suspense film, thriller film, monster film",
       "choices": [
         {
-          "title": "Spider-Man 2",
-          "year": 2004
+          "title": "Prometheus",
+          "year": 2012
         },
         {
-          "title": "Eternal Sunshine of the Spotless Mind",
-          "year": 2004
+          "title": "Life of Pi",
+          "year": 2012
         },
         {
-          "title": "Howl's Moving Castle",
-          "year": 2004
+          "title": "The Hunger Games",
+          "year": 2012
         },
         {
-          "title": "Kill Bill: Vol. 2",
-          "year": 2004
+          "title": "Drive",
+          "year": 2011
         }
       ],
       "answer": 0,
-      "selected_variant": "original",
+      "selected_variant": "perceptual",
       "directors": [
-        "Sam Raimi"
+        "Ridley Scott"
       ]
     }
   ],
