@@ -1,36 +1,35 @@
 {
-  "launch_date": "2026-12-08",
+  "launch_date": "2026-12-09",
   "time_zone": "UTC",
-  "daily_date": "2026-12-08",
-  "puzzle_number": 23,
+  "daily_date": "2026-12-09",
+  "puzzle_number": 24,
   "puzzles": [
     {
-      "id": "prometheus-2012",
-      "title": "Prometheus",
-      "year": 2012,
-      "genre": "science fiction film, horror film, science fiction horror film, adventure film, action film, suspense film, thriller film, monster film",
+      "id": "guardians-of-the-galaxy-vol-3-2023",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "year": 2023,
+      "genre": "speculative fiction film, adventure film, action film, comedy film, space opera, superhero film, science fiction film, crime film",
       "choices": [
         {
-          "title": "Prometheus",
-          "year": 2012
+          "title": "Guardians of the Galaxy Vol. 3",
+          "year": 2023
         },
         {
-          "title": "Life of Pi",
-          "year": 2012
+          "title": "The Martian"
         },
         {
-          "title": "The Hunger Games",
-          "year": 2012
+          "title": "Oppenheimer",
+          "year": 2023
         },
         {
-          "title": "Drive",
-          "year": 2011
+          "title": "Poor Things",
+          "year": 2023
         }
       ],
       "answer": 0,
-      "selected_variant": "perceptual",
+      "selected_variant": "original",
       "directors": [
-        "Ridley Scott"
+        "James Gunn"
       ]
     }
   ],
