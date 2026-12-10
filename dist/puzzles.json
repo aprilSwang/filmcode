@@ -1,35 +1,35 @@
 {
-  "launch_date": "2026-12-09",
+  "launch_date": "2026-12-10",
   "time_zone": "UTC",
-  "daily_date": "2026-12-09",
-  "puzzle_number": 24,
+  "daily_date": "2026-12-10",
+  "puzzle_number": 25,
   "puzzles": [
     {
-      "id": "guardians-of-the-galaxy-vol-3-2023",
-      "title": "Guardians of the Galaxy Vol. 3",
-      "year": 2023,
-      "genre": "speculative fiction film, adventure film, action film, comedy film, space opera, superhero film, science fiction film, crime film",
+      "id": "a-quiet-place-2018",
+      "title": "A Quiet Place",
+      "year": 2018,
+      "genre": "horror film, thriller film, science fiction film, apocalyptic film, post-apocalyptic film",
       "choices": [
         {
-          "title": "Guardians of the Galaxy Vol. 3",
-          "year": 2023
+          "title": "Annihilation",
+          "year": 2018
         },
         {
-          "title": "The Martian"
+          "title": "The Girl with the Dragon Tattoo"
         },
         {
-          "title": "Oppenheimer",
-          "year": 2023
+          "title": "Black Panther",
+          "year": 2018
         },
         {
-          "title": "Poor Things",
-          "year": 2023
+          "title": "A Quiet Place",
+          "year": 2018
         }
       ],
-      "answer": 0,
-      "selected_variant": "original",
+      "answer": 3,
+      "selected_variant": "perceptual",
       "directors": [
-        "James Gunn"
+        "John Krasinski"
       ]
     }
   ],
