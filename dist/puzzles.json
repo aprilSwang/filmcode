@@ -1,35 +1,33 @@
 {
-  "launch_date": "2026-12-10",
+  "launch_date": "2026-12-11",
   "time_zone": "UTC",
-  "daily_date": "2026-12-10",
-  "puzzle_number": 25,
+  "daily_date": "2026-12-11",
+  "puzzle_number": 26,
   "puzzles": [
     {
-      "id": "a-quiet-place-2018",
-      "title": "A Quiet Place",
-      "year": 2018,
-      "genre": "horror film, thriller film, science fiction film, apocalyptic film, post-apocalyptic film",
+      "id": "lightyear-film-2022",
+      "title": "Lightyear",
+      "year": 2022,
+      "genre": "family film, adventure film, comedy film, science fiction film, superhero fiction, animated film with LGBT character(s)",
       "choices": [
         {
-          "title": "Annihilation",
-          "year": 2018
+          "title": "Lightyear",
+          "year": 2022
         },
         {
-          "title": "The Girl with the Dragon Tattoo"
+          "title": "Brave"
         },
         {
-          "title": "Black Panther",
-          "year": 2018
+          "title": "Toy Story"
         },
         {
-          "title": "A Quiet Place",
-          "year": 2018
+          "title": "Frozen"
         }
       ],
-      "answer": 3,
-      "selected_variant": "perceptual",
+      "answer": 0,
+      "selected_variant": "original",
       "directors": [
-        "John Krasinski"
+        "Angus MacLane"
       ]
     }
   ],
