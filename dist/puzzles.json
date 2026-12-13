@@ -1,35 +1,35 @@
 {
-  "launch_date": "2026-12-12",
+  "launch_date": "2026-12-13",
   "time_zone": "UTC",
-  "daily_date": "2026-12-12",
-  "puzzle_number": 27,
+  "daily_date": "2026-12-13",
+  "puzzle_number": 28,
   "puzzles": [
     {
-      "id": "constantine-film-2005",
-      "title": "Constantine",
-      "year": 2005,
-      "genre": "superhero film, horror film, fantasy film, drama film, satanic film",
+      "id": "guardians-of-the-galaxy-vol-2-2017",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "year": 2017,
+      "genre": "adventure film, science fiction film, comedy film",
       "choices": [
         {
-          "title": "Howl's Moving Castle",
-          "year": 2004
+          "title": "The Shape of Water",
+          "year": 2017
         },
         {
-          "title": "Drive"
+          "title": "Another Earth"
         },
         {
-          "title": "Eternal Sunshine of the Spotless Mind",
-          "year": 2004
+          "title": "Coco",
+          "year": 2017
         },
         {
-          "title": "Constantine",
-          "year": 2005
+          "title": "Guardians of the Galaxy Vol. 2",
+          "year": 2017
         }
       ],
       "answer": 3,
       "selected_variant": "perceptual",
       "directors": [
-        "Francis Lawrence"
+        "James Gunn"
       ]
     }
   ],
