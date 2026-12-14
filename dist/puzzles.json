@@ -1,35 +1,36 @@
 {
-  "launch_date": "2026-12-13",
+  "launch_date": "2026-12-14",
   "time_zone": "UTC",
-  "daily_date": "2026-12-13",
-  "puzzle_number": 28,
+  "daily_date": "2026-12-14",
+  "puzzle_number": 29,
   "puzzles": [
     {
-      "id": "guardians-of-the-galaxy-vol-2-2017",
-      "title": "Guardians of the Galaxy Vol. 2",
-      "year": 2017,
-      "genre": "adventure film, science fiction film, comedy film",
+      "id": "rogue-one-2016",
+      "title": "Rogue One",
+      "year": 2016,
+      "genre": "space opera, fantasy film, action film, science fiction film, war film",
       "choices": [
         {
-          "title": "The Shape of Water",
-          "year": 2017
+          "title": "Mad Max: Fury Road"
         },
         {
-          "title": "Another Earth"
+          "title": "Joker"
         },
         {
-          "title": "Coco",
-          "year": 2017
+          "title": "Moonlight"
         },
         {
-          "title": "Guardians of the Galaxy Vol. 2",
-          "year": 2017
+          "title": "Rogue One",
+          "year": 2016
         }
       ],
       "answer": 3,
       "selected_variant": "perceptual",
+      "scheduled_date": "2026-12-14",
+      "edition_id": "daily-2026-12-14",
+      "reused_from": "2026-11-21",
       "directors": [
-        "James Gunn"
+        "Gareth Edwards"
       ]
     }
   ],
