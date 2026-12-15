@@ -1,36 +1,38 @@
 {
-  "launch_date": "2026-12-14",
+  "launch_date": "2026-12-15",
   "time_zone": "UTC",
-  "daily_date": "2026-12-14",
-  "puzzle_number": 29,
+  "daily_date": "2026-12-15",
+  "puzzle_number": 30,
   "puzzles": [
     {
-      "id": "rogue-one-2016",
-      "title": "Rogue One",
-      "year": 2016,
-      "genre": "space opera, fantasy film, action film, science fiction film, war film",
+      "id": "spider-man-across-the-spider-verse-2022",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2022,
+      "genre": "action comedy film, superhero film, action film, comedy film, drama fiction",
       "choices": [
         {
-          "title": "Mad Max: Fury Road"
+          "title": "The Grand Budapest Hotel"
         },
         {
-          "title": "Joker"
+          "title": "Barbie"
         },
         {
-          "title": "Moonlight"
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2022
         },
         {
-          "title": "Rogue One",
-          "year": 2016
+          "title": "La La land"
         }
       ],
-      "answer": 3,
-      "selected_variant": "perceptual",
-      "scheduled_date": "2026-12-14",
-      "edition_id": "daily-2026-12-14",
-      "reused_from": "2026-11-21",
+      "answer": 2,
+      "selected_variant": "original",
+      "scheduled_date": "2026-12-15",
+      "edition_id": "daily-2026-12-15",
+      "reused_from": "2026-11-22",
       "directors": [
-        "Gareth Edwards"
+        "Joaquim Dos Santos",
+        "Kemp Powers",
+        "Justin K. Thompson"
       ]
     }
   ],
