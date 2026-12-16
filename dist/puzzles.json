@@ -1,38 +1,36 @@
 {
-  "launch_date": "2026-12-15",
+  "launch_date": "2026-12-16",
   "time_zone": "UTC",
-  "daily_date": "2026-12-15",
-  "puzzle_number": 30,
+  "daily_date": "2026-12-16",
+  "puzzle_number": 31,
   "puzzles": [
     {
-      "id": "spider-man-across-the-spider-verse-2022",
-      "title": "Spider-Man: Across the Spider-Verse",
-      "year": 2022,
-      "genre": "action comedy film, superhero film, action film, comedy film, drama fiction",
+      "id": "blade-runner-2049",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "genre": "science fiction film, mystery film, cyberpunk, dystopian film, neo-noir, thriller film, drama film, action film",
       "choices": [
         {
-          "title": "The Grand Budapest Hotel"
+          "title": "Blade Runner 2049",
+          "year": 2017
         },
         {
-          "title": "Barbie"
+          "title": "Mad Max: Fury Road"
         },
         {
-          "title": "Spider-Man: Across the Spider-Verse",
-          "year": 2022
+          "title": "2001: A Space Odyssey"
         },
         {
-          "title": "La La land"
+          "title": "Thor: Ragnarok"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-15",
-      "edition_id": "daily-2026-12-15",
-      "reused_from": "2026-11-22",
+      "scheduled_date": "2026-12-16",
+      "edition_id": "daily-2026-12-16",
+      "reused_from": "2026-11-16",
       "directors": [
-        "Joaquim Dos Santos",
-        "Kemp Powers",
-        "Justin K. Thompson"
+        "Denis Villeneuve"
       ]
     }
   ],
