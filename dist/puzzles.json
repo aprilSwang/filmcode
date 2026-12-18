@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-16",
+  "launch_date": "2026-12-18",
   "time_zone": "UTC",
-  "daily_date": "2026-12-16",
-  "puzzle_number": 31,
+  "daily_date": "2026-12-18",
+  "puzzle_number": 32,
   "puzzles": [
     {
-      "id": "blade-runner-2049",
-      "title": "Blade Runner 2049",
-      "year": 2017,
-      "genre": "science fiction film, mystery film, cyberpunk, dystopian film, neo-noir, thriller film, drama film, action film",
+      "id": "alien-film-1979",
+      "title": "Alien",
+      "year": 1979,
+      "genre": "horror film, science fiction film, thriller film, body horror film, science fiction horror film, adventure film, fantasy film, mystery film",
       "choices": [
         {
-          "title": "Blade Runner 2049",
-          "year": 2017
+          "title": "Midnight in Paris"
         },
         {
-          "title": "Mad Max: Fury Road"
+          "title": "The Shining"
         },
         {
-          "title": "2001: A Space Odyssey"
+          "title": "Alien",
+          "year": 1979
         },
         {
-          "title": "Thor: Ragnarok"
+          "title": "Blue is the warmest color"
         }
       ],
-      "answer": 0,
-      "selected_variant": "original",
-      "scheduled_date": "2026-12-16",
-      "edition_id": "daily-2026-12-16",
-      "reused_from": "2026-11-16",
+      "answer": 2,
+      "selected_variant": "perceptual",
+      "scheduled_date": "2026-12-18",
+      "edition_id": "daily-2026-12-18",
+      "reused_from": "2026-12-06",
       "directors": [
-        "Denis Villeneuve"
+        "Ridley Scott"
       ]
     }
   ],
