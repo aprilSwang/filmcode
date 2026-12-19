@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-18",
+  "launch_date": "2026-12-19",
   "time_zone": "UTC",
-  "daily_date": "2026-12-18",
-  "puzzle_number": 32,
+  "daily_date": "2026-12-19",
+  "puzzle_number": 33,
   "puzzles": [
     {
-      "id": "alien-film-1979",
-      "title": "Alien",
-      "year": 1979,
-      "genre": "horror film, science fiction film, thriller film, body horror film, science fiction horror film, adventure film, fantasy film, mystery film",
+      "id": "guardians-of-the-galaxy-film-2014",
+      "title": "Guardians of the Galaxy",
+      "year": 2014,
+      "genre": "science fiction film, superhero film, comedy film, crime film",
       "choices": [
         {
-          "title": "Midnight in Paris"
+          "title": "Guardians of the Galaxy",
+          "year": 2014
         },
         {
-          "title": "The Shining"
+          "title": "Batman v Superman: Dawn of Justice"
         },
         {
-          "title": "Alien",
-          "year": 1979
+          "title": "Suicide Squad"
         },
         {
-          "title": "Blue is the warmest color"
+          "title": "The Martian"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "perceptual",
-      "scheduled_date": "2026-12-18",
-      "edition_id": "daily-2026-12-18",
-      "reused_from": "2026-12-06",
+      "scheduled_date": "2026-12-19",
+      "edition_id": "daily-2026-12-19",
+      "reused_from": "2026-11-28",
       "directors": [
-        "Ridley Scott"
+        "James Gunn"
       ]
     }
   ],
