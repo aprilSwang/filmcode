@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-19",
+  "launch_date": "2026-12-21",
   "time_zone": "UTC",
-  "daily_date": "2026-12-19",
-  "puzzle_number": 33,
+  "daily_date": "2026-12-21",
+  "puzzle_number": 34,
   "puzzles": [
     {
-      "id": "guardians-of-the-galaxy-film-2014",
-      "title": "Guardians of the Galaxy",
-      "year": 2014,
-      "genre": "science fiction film, superhero film, comedy film, crime film",
+      "id": "dune",
+      "title": "Dune",
+      "year": 2021,
+      "genre": "science fiction film, action film, adventure film, speculative fiction film",
       "choices": [
         {
-          "title": "Guardians of the Galaxy",
-          "year": 2014
+          "title": "Everything Everywhere All at Once",
+          "year": 2022
         },
         {
-          "title": "Batman v Superman: Dawn of Justice"
+          "title": "Oppenheimer"
         },
         {
-          "title": "Suicide Squad"
+          "title": "Dune",
+          "year": 2021
         },
         {
-          "title": "The Martian"
+          "title": "Soul",
+          "year": 2020
         }
       ],
-      "answer": 0,
-      "selected_variant": "perceptual",
-      "scheduled_date": "2026-12-19",
-      "edition_id": "daily-2026-12-19",
-      "reused_from": "2026-11-28",
+      "answer": 2,
+      "selected_variant": "original",
+      "scheduled_date": "2026-12-21",
       "directors": [
-        "James Gunn"
+        "Denis Villeneuve"
       ]
     }
   ],
