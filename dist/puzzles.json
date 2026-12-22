@@ -1,36 +1,37 @@
 {
-  "launch_date": "2026-12-21",
+  "launch_date": "2026-12-22",
   "time_zone": "UTC",
-  "daily_date": "2026-12-21",
-  "puzzle_number": 34,
+  "daily_date": "2026-12-22",
+  "puzzle_number": 35,
   "puzzles": [
     {
-      "id": "dune",
-      "title": "Dune",
-      "year": 2021,
-      "genre": "science fiction film, action film, adventure film, speculative fiction film",
+      "id": "iron-man-2008",
+      "title": "Iron Man",
+      "year": 2008,
+      "genre": "action film, science fiction film, adventure film, superhero film",
       "choices": [
         {
-          "title": "Everything Everywhere All at Once",
-          "year": 2022
+          "title": "Iron Man",
+          "year": 2008
         },
         {
-          "title": "Oppenheimer"
+          "title": "The Dark Knight",
+          "year": 2008
         },
         {
-          "title": "Dune",
-          "year": 2021
+          "title": "WALL-E",
+          "year": 2008
         },
         {
-          "title": "Soul",
-          "year": 2020
+          "title": "Avatar",
+          "year": 2009
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-21",
+      "scheduled_date": "2026-12-22",
       "directors": [
-        "Denis Villeneuve"
+        "Jon Favreau"
       ]
     }
   ],
