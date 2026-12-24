@@ -1,38 +1,34 @@
 {
-  "launch_date": "2026-12-23",
+  "launch_date": "2026-12-24",
   "time_zone": "UTC",
-  "daily_date": "2026-12-23",
-  "puzzle_number": 36,
+  "daily_date": "2026-12-24",
+  "puzzle_number": 37,
   "puzzles": [
     {
-      "id": "spider-man-3-2007",
-      "title": "Spider-Man 3",
-      "year": 2007,
-      "genre": "action film, thriller film, superhero film, science fiction film, drama film",
+      "id": "the-odyssey-2026",
+      "title": "The Odyssey",
+      "year": 2026,
+      "genre": "fantasy film, adventure film, action film, historical film, epic film",
       "choices": [
         {
-          "title": "Spider-Man 3",
-          "year": 2007
+          "title": "Dune: Part Two",
+          "year": 2024
         },
         {
-          "title": "Ratatouille",
-          "year": 2007
+          "title": "The Odyssey",
+          "year": 2026
         },
         {
-          "title": "The Dark Knight",
-          "year": 2008
+          "title": "A.I. Artificial Intelligence"
         },
         {
-          "title": "Paprika",
-          "year": 2006
+          "title": "Labyrinth"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-23",
-      "directors": [
-        "Sam Raimi"
-      ]
+      "scheduled_date": "2026-12-24",
+      "directors": []
     }
   ],
   "mode": "daily"
