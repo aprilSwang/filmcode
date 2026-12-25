@@ -1,34 +1,37 @@
 {
-  "launch_date": "2026-12-24",
+  "launch_date": "2026-12-25",
   "time_zone": "UTC",
-  "daily_date": "2026-12-24",
-  "puzzle_number": 37,
+  "daily_date": "2026-12-25",
+  "puzzle_number": 38,
   "puzzles": [
     {
-      "id": "the-odyssey-2026",
-      "title": "The Odyssey",
-      "year": 2026,
-      "genre": "fantasy film, adventure film, action film, historical film, epic film",
+      "id": "blade-runner",
+      "title": "Blade Runner",
+      "year": 1982,
+      "genre": "tech noir, cyberpunk, thriller film, neo-noir, dystopian film, film noir, science fiction film, drama film",
       "choices": [
         {
-          "title": "Dune: Part Two",
-          "year": 2024
+          "title": "The Shining",
+          "year": 1980
         },
         {
-          "title": "The Odyssey",
-          "year": 2026
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982
         },
         {
-          "title": "A.I. Artificial Intelligence"
+          "title": "Blade Runner",
+          "year": 1982
         },
         {
-          "title": "Labyrinth"
+          "title": "The Shape of Water"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-24",
-      "directors": []
+      "scheduled_date": "2026-12-25",
+      "directors": [
+        "Ridley Scott"
+      ]
     }
   ],
   "mode": "daily"
