@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-25",
+  "launch_date": "2026-12-26",
   "time_zone": "UTC",
-  "daily_date": "2026-12-25",
-  "puzzle_number": 38,
+  "daily_date": "2026-12-26",
+  "puzzle_number": 39,
   "puzzles": [
     {
-      "id": "blade-runner",
-      "title": "Blade Runner",
-      "year": 1982,
-      "genre": "tech noir, cyberpunk, thriller film, neo-noir, dystopian film, film noir, science fiction film, drama film",
+      "id": "300-film-2007",
+      "title": "300",
+      "year": 2007,
+      "genre": "action film, war film, sword-and-sandal film, drama film, epic film, classical antiquity film",
       "choices": [
         {
-          "title": "The Shining",
-          "year": 1980
+          "title": "300",
+          "year": 2007
         },
         {
-          "title": "E.T. the Extra-Terrestrial",
-          "year": 1982
+          "title": "Ratatouille",
+          "year": 2007
         },
         {
-          "title": "Blade Runner",
-          "year": 1982
+          "title": "The Dark Knight",
+          "year": 2008
         },
         {
-          "title": "The Shape of Water"
+          "title": "King Kong"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-25",
+      "scheduled_date": "2026-12-26",
       "directors": [
-        "Ridley Scott"
+        "Zack Snyder"
       ]
     }
   ],
