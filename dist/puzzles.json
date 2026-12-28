@@ -1,37 +1,37 @@
 {
-  "launch_date": "2026-12-27",
+  "launch_date": "2026-12-28",
   "time_zone": "UTC",
-  "daily_date": "2026-12-27",
-  "puzzle_number": 40,
+  "daily_date": "2026-12-28",
+  "puzzle_number": 41,
   "puzzles": [
     {
-      "id": "alien-3-1992",
-      "title": "Alien 3",
-      "year": 1992,
-      "genre": "horror film, science fiction film, adventure film, prison film, science fiction horror film, thriller film, suspense film, action film",
+      "id": "gladiator-2000",
+      "title": "Gladiator",
+      "year": 2000,
+      "genre": "sword-and-sandal film, melodrama, action film, drama film, adventure film, epic film, historical film, historical drama film",
       "choices": [
         {
-          "title": "The Lion King",
-          "year": 1994
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "year": 2001
         },
         {
-          "title": "Jurassic Park",
-          "year": 1993
+          "title": "Crouching Tiger, Hidden Dragon",
+          "year": 2000
         },
         {
-          "title": "Terminator 2: Judgment Day",
-          "year": 1991
+          "title": "Harry Potter and the Sorcerer's Stone",
+          "year": 2001
         },
         {
-          "title": "Alien 3",
-          "year": 1992
+          "title": "Gladiator",
+          "year": 2000
         }
       ],
       "answer": 3,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-27",
+      "scheduled_date": "2026-12-28",
       "directors": [
-        "David Fincher"
+        "Ridley Scott"
       ]
     }
   ],
