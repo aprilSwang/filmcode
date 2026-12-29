@@ -1,37 +1,36 @@
 {
-  "launch_date": "2026-12-28",
+  "launch_date": "2026-12-29",
   "time_zone": "UTC",
-  "daily_date": "2026-12-28",
-  "puzzle_number": 41,
+  "daily_date": "2026-12-29",
+  "puzzle_number": 42,
   "puzzles": [
     {
-      "id": "gladiator-2000",
-      "title": "Gladiator",
-      "year": 2000,
-      "genre": "sword-and-sandal film, melodrama, action film, drama film, adventure film, epic film, historical film, historical drama film",
+      "id": "avatar",
+      "title": "Avatar",
+      "year": 2009,
+      "genre": "science fiction film, action film, adventure film, military science fiction, live-action/animated film, epic film, white savior film",
       "choices": [
         {
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "year": 2001
+          "title": "Up"
         },
         {
-          "title": "Crouching Tiger, Hidden Dragon",
-          "year": 2000
+          "title": "Matrix"
         },
         {
-          "title": "Harry Potter and the Sorcerer's Stone",
-          "year": 2001
+          "title": "Avatar",
+          "year": 2009
         },
         {
-          "title": "Gladiator",
-          "year": 2000
+          "title": "How to Train Your Dragon"
         }
       ],
-      "answer": 3,
+      "answer": 2,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-28",
+      "scheduled_date": "2026-12-29",
+      "edition_id": "daily-2026-12-29",
+      "reused_from": "2026-11-20",
       "directors": [
-        "Ridley Scott"
+        "James Cameron"
       ]
     }
   ],
