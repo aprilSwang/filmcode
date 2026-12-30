@@ -1,36 +1,36 @@
 {
-  "launch_date": "2026-12-29",
+  "launch_date": "2026-12-30",
   "time_zone": "UTC",
-  "daily_date": "2026-12-29",
-  "puzzle_number": 42,
+  "daily_date": "2026-12-30",
+  "puzzle_number": 43,
   "puzzles": [
     {
-      "id": "avatar",
-      "title": "Avatar",
-      "year": 2009,
-      "genre": "science fiction film, action film, adventure film, military science fiction, live-action/animated film, epic film, white savior film",
+      "id": "jurassic-park",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "genre": "science fiction film, adventure film, action film, thriller film",
       "choices": [
         {
-          "title": "Up"
+          "title": "Jurassic Park",
+          "year": 1993
         },
         {
-          "title": "Matrix"
+          "title": "Mission Impossible 4"
         },
         {
-          "title": "Avatar",
-          "year": 2009
+          "title": "Pulp Fiction"
         },
         {
-          "title": "How to Train Your Dragon"
+          "title": "Dune"
         }
       ],
-      "answer": 2,
+      "answer": 0,
       "selected_variant": "original",
-      "scheduled_date": "2026-12-29",
-      "edition_id": "daily-2026-12-29",
-      "reused_from": "2026-11-20",
+      "scheduled_date": "2026-12-30",
+      "edition_id": "daily-2026-12-30",
+      "reused_from": "2026-11-24",
       "directors": [
-        "James Cameron"
+        "Steven Spielberg"
       ]
     }
   ],
